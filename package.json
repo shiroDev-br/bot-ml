@@ -1,0 +1,42 @@
+{
+  "name": "bot-mercadolivre",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "web": "tsx src/web/server.ts",
+    "worker": "tsx src/pipeline/worker.ts",
+    "sender": "tsx src/whatsapp/sender.ts",
+    "collect": "tsx src/pipeline/collect-cli.ts",
+    "admin:create": "tsx src/cli/create-admin.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "DATABASE_URL=postgres://test@127.0.0.1:1/test LOGIN_LINK_SECRET=test-secret-test-secret-test-secret-1234 node --import tsx --test 'src/**/*.test.ts'",
+    "collect:vps": "scripts/collect-vps.sh",
+    "logs:vps": "ssh root@187.127.38.71 'cd /opt/bot-mercadolivre && docker compose logs --tail=100 -f'",
+    "deploy": "scripts/deploy.sh",
+    "ml:login-local": "tsx src/cli/ml-login-local.ts",
+    "ml:install": "tsx src/cli/ml-install-session.ts"
+  },
+  "dependencies": {
+    "amqp-connection-manager": "5.0.1",
+    "amqplib": "2.2.0",
+    "baileys": "7.0.0-rc14",
+    "jimp": "1.6.1",
+    "pino": "9.14.0",
+    "playwright": "1.64.1",
+    "postgres": "3.4.9",
+    "qrcode": "1.5.4",
+    "tsx": "4.23.15",
+    "ws": "8.22.2"
+  },
+  "devDependencies": {
+    "@types/amqplib": "0.10.8",
+    "@types/node": "22.20.5",
+    "@types/qrcode": "1.5.6",
+    "@types/ws": "8.18.2",
+    "typescript": "7.0.2"
+  }
+}

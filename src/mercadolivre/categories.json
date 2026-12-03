@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "MLB5672",
+  "name": "Acessórios para Veículos",
+  "children": [
+   {
+    "id": "MLB1747",
+    "name": "Aces. de Carros e Caminhonetes"
+   },
+   {
+    "id": "MLB1771",
+    "name": "Aces. de Motos e Quadriciclos"
+   },
+   {
+    "id": "MLB6005",
+    "name": "Acessórios Náuticos"
+   },
+   {
+    "id": "MLB438364",
+    "name": "Acessórios de Linha Pesada"
+   },
+   {
+    "id": "MLB2227",
+    "name": "Ferramentas para Veículos"
+   },
+   {
+    "id": "MLB45468",
+    "name": "GNV"
+   },
+   {
+    "id": "MLB457400",
+    "name": "Instalações de pneus"
+   },
+   {
+    "id": "MLB188063",
+    "name": "Limpeza Automotiva"
+   },
+   {
+    "id": "MLB456111",
+    "name": "Lubrificantes e Fluidos"
+   },
+   {
+    "id": "MLB458209",
+    "name": "Motos"
+   },
+   {
+    "id": "MLB8531",
+    "name": "Navegadores GPS para Vehículos"
+   },
+   {
+    "id": "MLB260634",
+    "name": "Performance"
+   },
+   {
+    "id": "MLB456046",
+    "name": "Peças Náuticas"
+   },
+   {
+    "id": "MLB22693",
+    "name": "Peças de Carros e Caminhonetes"
+   },
+   {
+    "id": "MLB419936",
+    "name": "Peças de Linha Pesada"
+   },
+   {
+    "id": "MLB243551",
+    "name": "Peças de Motos e Quadriciclos"
+   },
+   {
+    "id": "MLB2238",
+    "name": "Pneus e Acessórios"
+   },
+   {
+    "id": "MLB255788",
+    "name": "Rodas"
+   },
+   {
+    "id": "MLB2239",
+    "name": "Segurança Veicular"
+   },
+   {
+    "id": "MLB377674",
+    "name": "Serviços Programados"
+   },
+   {
+    "id": "MLB3381",
+    "name": "Som Automotivo"
+   },
+   {
+    "id": "MLB455216",
+    "name": "Tags de Pagamento de Pedágio"
+   },
+   {
+    "id": "MLB1776",
+    "name": "Tuning"
+   }
+  ]
+ },
+ {
+  "id": "MLB271599",
+  "name": "Agro",
+  "children": [
+   {
+    "id": "MLB446791",
+    "name": "Agricultura de Precisão"
+   },
+   {
+    "id": "MLB442346",
+    "name": "Animais"
+   },
+   {
+    "id": "MLB456826",
+    "name": "Apicultura"
+   },
+   {
+    "id": "MLB456820",
+    "name": "Armezenamento"
+   },
+   {
+    "id": "MLB456833",
+    "name": "Energia Renovável"
+   },
+   {
+    "id": "MLB456927",
+    "name": "Ferramentas de Trabalho"
+   },
+   {
+    "id": "MLB456932",
+    "name": "Fertilizantes"
+   },
+   {
+    "id": "MLB454448",
+    "name": "Infra-estrutura Rural"
+   },
+   {
+    "id": "MLB442343",
+    "name": "Insumos Agrícolas"
+   },
+   {
+    "id": "MLB271641",
+    "name": "Insumos Gadeiros"
+   },
+   {
+    "id": "MLB457264",
+    "name": "Irrigação"
+   },
+   {
+    "id": "MLB456817",
+    "name": "Lubrificantes e Fluidos"
+   },
+   {
+    "id": "MLB1514",
+    "name": "Maquinaria Agrícola"
+   },
+   {
+    "id": "MLB457084",
+    "name": "Máquinas Forrageiras"
+   },
+   {
+    "id": "MLB442351",
+    "name": "Peças Maquinaria Agrícola"
+   },
+   {
+    "id": "MLB457052",
+    "name": "Produçao Animal"
+   },
+   {
+    "id": "MLB456795",
+    "name": "Proteção de Culturas"
+   },
+   {
+    "id": "MLB456964",
+    "name": "Sementes Agrícolas"
+   }
+  ]
+ },
+ {
+  "id": "MLB1403",
+  "name": "Alimentos e Bebidas",
+  "children": [
+   {
+    "id": "MLB278123",
+    "name": "Bebidas"
+   },
+   {
+    "id": "MLB410883",
+    "name": "Comida Preparada"
+   },
+   {
+    "id": "MLB455292",
+    "name": "Congelados"
+   },
+   {
+    "id": "MLB439739",
+    "name": "Frescos"
+   },
+   {
+    "id": "MLB455505",
+    "name": "Kefir"
+   },
+   {
+    "id": "MLB1423",
+    "name": "Mercearia"
+   }
+  ]
+ },
+ {
+  "id": "MLB1368",
+  "name": "Arte, Papelaria e Armarinho",
+  "children": [
+   {
+    "id": "MLB1369",
+    "name": "Arte e Trabalhos Manuais"
+   },
+   {
+    "id": "MLB270263",
+    "name": "Artigos de Armarinho"
+   },
+   {
+    "id": "MLB44011",
+    "name": "Materiais Escolares"
+   }
+  ]
+ },
+ {
+  "id": "MLB1384",
+  "name": "Bebês",
+  "children": [
+   {
+    "id": "MLB5360",
+    "name": "Alimentação e Amamentação"
+   },
+   {
+    "id": "MLB39965",
+    "name": "Alimentos para Bebês"
+   },
+   {
+    "id": "MLB420332",
+    "name": "Andadores e Mini Veículos"
+   },
+   {
+    "id": "MLB420334",
+    "name": "Banho do Bebê"
+   },
+   {
+    "id": "MLB1392",
+    "name": "Brinquedos para Bebês"
+   },
+   {
+    "id": "MLB40563",
+    "name": "Cercadinho"
+   },
+   {
+    "id": "MLB420293",
+    "name": "Chupetas e Mordedores"
+   },
+   {
+    "id": "MLB420375",
+    "name": "Higiene e Cuidados com o Bebê"
+   },
+   {
+    "id": "MLB420295",
+    "name": "Maternidade"
+   },
+   {
+    "id": "MLB420409",
+    "name": "Passeio do Bebê"
+   },
+   {
+    "id": "MLB420361",
+    "name": "Quarto do Bebê"
+   },
+   {
+    "id": "MLB1396",
+    "name": "Roupas de Bebê"
+   },
+   {
+    "id": "MLB420353",
+    "name": "Saúde do Bebê"
+   },
+   {
+    "id": "MLB5358",
+    "name": "Segurança para Bebê"
+   }
+  ]
+ },
+ {
+  "id": "MLB1246",
+  "name": "Beleza e Cuidado Pessoal",
+  "children": [
+   {
+    "id": "MLB455174",
+    "name": "Artefatos para Cabelo"
+   },
+   {
+    "id": "MLB264751",
+    "name": "Artigos para Cabeleireiros"
+   },
+   {
+    "id": "MLB264787",
+    "name": "Barbearia"
+   },
+   {
+    "id": "MLB199407",
+    "name": "Cuidados com a Pele"
+   },
+   {
+    "id": "MLB1263",
+    "name": "Cuidados com o Cabelo"
+   },
+   {
+    "id": "MLB5383",
+    "name": "Depilação"
+   },
+   {
+    "id": "MLB431646",
+    "name": "Farmácia"
+   },
+   {
+    "id": "MLB198312",
+    "name": "Higiene Pessoal"
+   },
+   {
+    "id": "MLB29884",
+    "name": "Manicure e Pedicure"
+   },
+   {
+    "id": "MLB1248",
+    "name": "Maquiagem"
+   },
+   {
+    "id": "MLB6284",
+    "name": "Perfumes"
+   },
+   {
+    "id": "MLB278194",
+    "name": "Tratamentos de Beleza"
+   }
+  ]
+ },
+ {
+  "id": "MLB1132",
+  "name": "Brinquedos e Hobbies",
+  "children": [
+   {
+    "id": "MLB432991",
+    "name": "Anti-stress e Engenho"
+   },
+   {
+    "id": "MLB6911",
+    "name": "Ar Livre e Playground"
+   },
+   {
+    "id": "MLB418656",
+    "name": "Artes e Atividades"
+   },
+   {
+    "id": "MLB264337",
+    "name": "Bonecos e Bonecas"
+   },
+   {
+    "id": "MLB2961",
+    "name": "Brinquedos Eletrônicos"
+   },
+   {
+    "id": "MLB432818",
+    "name": "Brinquedos de Faz de Conta"
+   },
+   {
+    "id": "MLB455425",
+    "name": "Brinquedos de Montar"
+   },
+   {
+    "id": "MLB39492",
+    "name": "Brinquedos de Pegadinhas"
+   },
+   {
+    "id": "MLB433069",
+    "name": "Brinquedos de Praia e Piscina"
+   },
+   {
+    "id": "MLB3655",
+    "name": "Brinquedos para Bebês"
+   },
+   {
+    "id": "MLB433060",
+    "name": "Casinhas e Barracas"
+   },
+   {
+    "id": "MLB433047",
+    "name": "Fantoches e Marionetas"
+   },
+   {
+    "id": "MLB432873",
+    "name": "Hobbies"
+   },
+   {
+    "id": "MLB11229",
+    "name": "Instrumentos Musicais"
+   },
+   {
+    "id": "MLB437648",
+    "name": "Jogos de Salão"
+   },
+   {
+    "id": "MLB432988",
+    "name": "Jogos de Tabuleiro e Cartas"
+   },
+   {
+    "id": "MLB255050",
+    "name": "Lançadores de Brinquedo"
+   },
+   {
+    "id": "MLB270072",
+    "name": "Mesas e Cadeiras"
+   },
+   {
+    "id": "MLB6905",
+    "name": "Mini Veículos e Bicicletas"
+   },
+   {
+    "id": "MLB457877",
+    "name": "Miniaturas"
+   },
+   {
+    "id": "MLB437690",
+    "name": "Patins e Skates"
+   },
+   {
+    "id": "MLB1166",
+    "name": "Pelúcias"
+   },
+   {
+    "id": "MLB12468",
+    "name": "Piscinas de Bolas e Infláveis"
+   },
+   {
+    "id": "MLB432871",
+    "name": "Veículos de Brinquedo"
+   },
+   {
+    "id": "MLB1831",
+    "name": "Álbuns e Figurinhas"
+   }
+  ]
+ },
+ {
+  "id": "MLB1430",
+  "name": "Calçados, Roupas e Bolsas",
+  "children": [
+   {
+    "id": "MLB1451",
+    "name": "Acessórios de Moda"
+   },
+   {
+    "id": "MLB455528",
+    "name": "Agasalhos"
+   },
+   {
+    "id": "MLB188064",
+    "name": "Bermudas e Shorts"
+   },
+   {
+    "id": "MLB3112",
+    "name": "Blusas"
+   },
+   {
+    "id": "MLB23262",
+    "name": "Calçados"
+   },
+   {
+    "id": "MLB188065",
+    "name": "Calças"
+   },
+   {
+    "id": "MLB107292",
+    "name": "Camisas"
+   },
+   {
+    "id": "MLB31447",
+    "name": "Camisetas e Regatas"
+   },
+   {
+    "id": "MLB271862",
+    "name": "Indumentária Laboral e Escolar"
+   },
+   {
+    "id": "MLB455550",
+    "name": "Kimonos"
+   },
+   {
+    "id": "MLB271219",
+    "name": "Kits de Conjuntos de Roupa"
+   },
+   {
+    "id": "MLB278018",
+    "name": "Leggings"
+   },
+   {
+    "id": "MLB27250",
+    "name": "Macacão"
+   },
+   {
+    "id": "MLB1457",
+    "name": "Malas e Bolsas"
+   },
+   {
+    "id": "MLB270215",
+    "name": "Moda Fitness"
+   },
+   {
+    "id": "MLB430391",
+    "name": "Moda Praia"
+   },
+   {
+    "id": "MLB108786",
+    "name": "Moda Íntima e Lingerie"
+   },
+   {
+    "id": "MLB5366",
+    "name": "Roupas para Bebês"
+   },
+   {
+    "id": "MLB185489",
+    "name": "Saias"
+   },
+   {
+    "id": "MLB108831",
+    "name": "Ternos"
+   },
+   {
+    "id": "MLB108704",
+    "name": "Vestidos"
+   }
+  ]
+ },
+ {
+  "id": "MLB1039",
+  "name": "Câmeras e Acessórios",
+  "children": [
+   {
+    "id": "MLB1049",
+    "name": "Acessórios para Câmeras"
+   },
+   {
+    "id": "MLB5849",
+    "name": "Cabos"
+   },
+   {
+    "id": "MLB191839",
+    "name": "Câmeras"
+   },
+   {
+    "id": "MLB430403",
+    "name": "Drones e Acessórios"
+   },
+   {
+    "id": "MLB1048",
+    "name": "Equipamento de Revelação"
+   },
+   {
+    "id": "MLB6989",
+    "name": "Filmadoras"
+   },
+   {
+    "id": "MLB4062",
+    "name": "Instrumentos Ópticos "
+   },
+   {
+    "id": "MLB438021",
+    "name": "Lentes e Filtros"
+   },
+   {
+    "id": "MLB430984",
+    "name": "Peças para Câmeras"
+   },
+   {
+    "id": "MLB437831",
+    "name": "Álbuns e Porta-retratos"
+   }
+  ]
+ },
+ {
+  "id": "MLB1574",
+  "name": "Casa, Móveis e Decoração",
+  "children": [
+   {
+    "id": "MLB1613",
+    "name": "Banheiros"
+   },
+   {
+    "id": "MLB438928",
+    "name": "Camas, Colchões e Acessórios"
+   },
+   {
+    "id": "MLB1618",
+    "name": "Cozinha"
+   },
+   {
+    "id": "MLB264051",
+    "name": "Cuidado da Casa e Lavanderia"
+   },
+   {
+    "id": "MLB1631",
+    "name": "Enfeites e Decoração da Casa"
+   },
+   {
+    "id": "MLB1582",
+    "name": "Iluminação Residencial"
+   },
+   {
+    "id": "MLB459667",
+    "name": "Instalações de Móveis"
+   },
+   {
+    "id": "MLB1621",
+    "name": "Jardim e Ar Livre"
+   },
+   {
+    "id": "MLB436380",
+    "name": "Móveis para Casa"
+   },
+   {
+    "id": "MLB436414",
+    "name": "Organização para Casa"
+   },
+   {
+    "id": "MLB7069",
+    "name": "Segurança para Casa"
+   },
+   {
+    "id": "MLB436246",
+    "name": "Têxteis de Casa e Decoração"
+   }
+  ]
+ },
+ {
+  "id": "MLB1051",
+  "name": "Celulares e Telefones",
+  "children": [
+   {
+    "id": "MLB3813",
+    "name": "Acessórios para Celulares"
+   },
+   {
+    "id": "MLB1055",
+    "name": "Celulares e Smartphones"
+   },
+   {
+    "id": "MLB7462",
+    "name": "Peças para Celular"
+   },
+   {
+    "id": "MLB2908",
+    "name": "Rádio Comunicadores"
+   },
+   {
+    "id": "MLB417704",
+    "name": "Smartwatches e Acessórios"
+   },
+   {
+    "id": "MLB438616",
+    "name": "Tarifadores e Cabines"
+   },
+   {
+    "id": "MLB438581",
+    "name": "Telefonia Fixa e Sem Fio"
+   },
+   {
+    "id": "MLB7502",
+    "name": "VoIP"
+   },
+   {
+    "id": "MLB459590",
+    "name": "Óculos"
+   }
+  ]
+ },
+ {
+  "id": "MLB1500",
+  "name": "Construção",
+  "children": [
+   {
+    "id": "MLB438772",
+    "name": "Aberturas"
+   },
+   {
+    "id": "MLB455443",
+    "name": "Acessórios de Construção"
+   },
+   {
+    "id": "MLB435273",
+    "name": "Encanamento"
+   },
+   {
+    "id": "MLB2467",
+    "name": "Energia"
+   },
+   {
+    "id": "MLB241354",
+    "name": "Loja das Tintas"
+   },
+   {
+    "id": "MLB403697",
+    "name": "Materiais de Obra"
+   },
+   {
+    "id": "MLB269773",
+    "name": "Mobiliário para Banheiros"
+   },
+   {
+    "id": "MLB269958",
+    "name": "Mobiliário para Cozinhas"
+   },
+   {
+    "id": "MLB1502",
+    "name": "Máquinas para Construção"
+   },
+   {
+    "id": "MLB14548",
+    "name": "Pisos e Rejuntes"
+   }
+  ]
+ },
+ {
+  "id": "MLB5726",
+  "name": "Eletrodomésticos",
+  "children": [
+   {
+    "id": "MLB252358",
+    "name": "Ar e Ventilação"
+   },
+   {
+    "id": "MLB21171",
+    "name": "Bebedouros e Purificadores"
+   },
+   {
+    "id": "MLB439347",
+    "name": "Cuidado Pessoal"
+   },
+   {
+    "id": "MLB1580",
+    "name": "Fornos e Fogões"
+   },
+   {
+    "id": "MLB438282",
+    "name": "Lavadores"
+   },
+   {
+    "id": "MLB438284",
+    "name": "Pequenos Eletrodomésticos"
+   },
+   {
+    "id": "MLB1576",
+    "name": "Refrigeração"
+   }
+  ]
+ },
+ {
+  "id": "MLB1000",
+  "name": "Eletrônicos, Áudio e Vídeo",
+  "children": [
+   {
+    "id": "MLB1007",
+    "name": "Acessórios para TV"
+   },
+   {
+    "id": "MLB4887",
+    "name": "Acessórios para Áudio e Vídeo"
+   },
+   {
+    "id": "MLB1001",
+    "name": "Aparelhos DVD e Bluray"
+   },
+   {
+    "id": "MLB271208",
+    "name": "Bolsas e Estojos"
+   },
+   {
+    "id": "MLB10737",
+    "name": "Cabos"
+   },
+   {
+    "id": "MLB459686",
+    "name": "Caixas de Sincronização HDMI"
+   },
+   {
+    "id": "MLB6999",
+    "name": "Componentes Eletrônicos"
+   },
+   {
+    "id": "MLB4914",
+    "name": "Controles Remotos"
+   },
+   {
+    "id": "MLB264065",
+    "name": "Drones e Acessórios"
+   },
+   {
+    "id": "MLB133950",
+    "name": "Media Streaming"
+   },
+   {
+    "id": "MLB4901",
+    "name": "Outros Eletrônicos"
+   },
+   {
+    "id": "MLB322074",
+    "name": "Peças para TV"
+   },
+   {
+    "id": "MLB4900",
+    "name": "Pilhas e Carregadores"
+   },
+   {
+    "id": "MLB2830",
+    "name": "Projetores e Telas"
+   },
+   {
+    "id": "MLB1002",
+    "name": "Televisores"
+   },
+   {
+    "id": "MLB3835",
+    "name": "Áudio"
+   }
+  ]
+ },
+ {
+  "id": "MLB1276",
+  "name": "Esportes e Fitness",
+  "children": [
+   {
+    "id": "MLB2480",
+    "name": "Artes Marciais e Boxe"
+   },
+   {
+    "id": "MLB223366",
+    "name": "Badminton"
+   },
+   {
+    "id": "MLB1309",
+    "name": "Basquete"
+   },
+   {
+    "id": "MLB10539",
+    "name": "Beisebol e Softbol"
+   },
+   {
+    "id": "MLB1362",
+    "name": "Camping, Caça e Pesca"
+   },
+   {
+    "id": "MLB1978",
+    "name": "Canoas, Caiaques e Infláveis"
+   },
+   {
+    "id": "MLB1292",
+    "name": "Ciclismo"
+   },
+   {
+    "id": "MLB458011",
+    "name": "Cotoveleiras"
+   },
+   {
+    "id": "MLB223498",
+    "name": "Equitação"
+   },
+   {
+    "id": "MLB417504",
+    "name": "Esgrima"
+   },
+   {
+    "id": "MLB421368",
+    "name": "Esqui e Snowboard"
+   },
+   {
+    "id": "MLB1338",
+    "name": "Fitness e Musculação"
+   },
+   {
+    "id": "MLB1286",
+    "name": "Futebol"
+   },
+   {
+    "id": "MLB1302",
+    "name": "Futebol Americano"
+   },
+   {
+    "id": "MLB9900",
+    "name": "Golfe"
+   },
+   {
+    "id": "MLB438767",
+    "name": "Handebol"
+   },
+   {
+    "id": "MLB251434",
+    "name": "Hóquei"
+   },
+   {
+    "id": "MLB438999",
+    "name": "Jogos de Salão"
+   },
+   {
+    "id": "MLB37853",
+    "name": "Kitesurf"
+   },
+   {
+    "id": "MLB1279",
+    "name": "Mergulho"
+   },
+   {
+    "id": "MLB1339",
+    "name": "Moda Fitness"
+   },
+   {
+    "id": "MLB123103",
+    "name": "Monitores Esportivos"
+   },
+   {
+    "id": "MLB1278",
+    "name": "Natação"
+   },
+   {
+    "id": "MLB9896",
+    "name": "Paintball"
+   },
+   {
+    "id": "MLB67936",
+    "name": "Parapente"
+   },
+   {
+    "id": "MLB410723",
+    "name": "Patinetes e Scooters"
+   },
+   {
+    "id": "MLB1293",
+    "name": "Patín e Skateboard"
+   },
+   {
+    "id": "MLB278252",
+    "name": "Pilates e Yoga"
+   },
+   {
+    "id": "MLB1357",
+    "name": "Rapel, Montanhismo e Escalada"
+   },
+   {
+    "id": "MLB270338",
+    "name": "Rugby"
+   },
+   {
+    "id": "MLB180337",
+    "name": "Slackline"
+   },
+   {
+    "id": "MLB438178",
+    "name": "Suplementos e Shakers"
+   },
+   {
+    "id": "MLB1281",
+    "name": "Surf e Bodyboard"
+   },
+   {
+    "id": "MLB440904",
+    "name": "Tiro Esportivo"
+   },
+   {
+    "id": "MLB3900",
+    "name": "Tênis"
+   },
+   {
+    "id": "MLB1322",
+    "name": "Tênis, Paddle e Squash"
+   },
+   {
+    "id": "MLB422153",
+    "name": "Vôlei"
+   },
+   {
+    "id": "MLB12213",
+    "name": "Wakeboard e Esquí Acuático"
+   },
+   {
+    "id": "MLB439278",
+    "name": "Windsurfe"
+   }
+  ]
+ },
+ {
+  "id": "MLB263532",
+  "name": "Ferramentas",
+  "children": [
+   {
+    "id": "MLB2528",
+    "name": "Acessórios para Ferramentas"
+   },
+   {
+    "id": "MLB189210",
+    "name": "Caixas e Organizadores"
+   },
+   {
+    "id": "MLB2526",
+    "name": "Ferramentas Elétricas"
+   },
+   {
+    "id": "MLB439064",
+    "name": "Ferramentas Industriais"
+   },
+   {
+    "id": "MLB2527",
+    "name": "Ferramentas Manuais"
+   },
+   {
+    "id": "MLB437789",
+    "name": "Ferramentas Pneumáticas"
+   },
+   {
+    "id": "MLB269932",
+    "name": "Ferramentas para Jardim"
+   },
+   {
+    "id": "MLB5550",
+    "name": "Medições e Instrumentação"
+   }
+  ]
+ },
+ {
+  "id": "MLB12404",
+  "name": "Festas e Lembrancinhas",
+  "children": [
+   {
+    "id": "MLB256810",
+    "name": "Artigos para Festas"
+   },
+   {
+    "id": "MLB457647",
+    "name": "Convites"
+   },
+   {
+    "id": "MLB50656",
+    "name": "Decoração de Festa"
+   },
+   {
+    "id": "MLB256841",
+    "name": "Descartáveis para Festa"
+   },
+   {
+    "id": "MLB457417",
+    "name": "Equipamento para Festas"
+   },
+   {
+    "id": "MLB438497",
+    "name": "Espuma, Serpentinas e Confete"
+   },
+   {
+    "id": "MLB455857",
+    "name": "Fantasias e Cosplay"
+   },
+   {
+    "id": "MLB457487",
+    "name": "Garrafas"
+   },
+   {
+    "id": "MLB277580",
+    "name": "Kits Imprimíveis para Festas"
+   },
+   {
+    "id": "MLB40189",
+    "name": "Lembrancinhas"
+   },
+   {
+    "id": "MLB457521",
+    "name": "Lembrancinhas para Fiestas"
+   },
+   {
+    "id": "MLB260364",
+    "name": "Plaquinhas para Festas"
+   }
+  ]
+ },
+ {
+  "id": "MLB1144",
+  "name": "Games",
+  "children": [
+   {
+    "id": "MLB438578",
+    "name": "Acessórios para Consoles"
+   },
+   {
+    "id": "MLB439527",
+    "name": "Acessórios para PC Gaming"
+   },
+   {
+    "id": "MLB11172",
+    "name": "Consoles"
+   },
+   {
+    "id": "MLB51149",
+    "name": "Fliperamas e Arcade"
+   },
+   {
+    "id": "MLB438579",
+    "name": "Peças para Consoles"
+   },
+   {
+    "id": "MLB186456",
+    "name": "Video Games"
+   }
+  ]
+ },
+ {
+  "id": "MLB1499",
+  "name": "Indústria e Comércio",
+  "children": [
+   {
+    "id": "MLB438906",
+    "name": "Arquitetura e Desenho"
+   },
+   {
+    "id": "MLB270864",
+    "name": "Embalagem e Logística"
+   },
+   {
+    "id": "MLB454798",
+    "name": "Equipamento Médico"
+   },
+   {
+    "id": "MLB5452",
+    "name": "Equipamento para Comércios"
+   },
+   {
+    "id": "MLB2102",
+    "name": "Equipamento para Escritórios"
+   },
+   {
+    "id": "MLB454785",
+    "name": "Ferramentas Industriais"
+   },
+   {
+    "id": "MLB268412",
+    "name": "Gastronomia e Hotelaria"
+   },
+   {
+    "id": "MLB5446",
+    "name": "Gráfica e Impressão"
+   },
+   {
+    "id": "MLB439267",
+    "name": "Publicidade e Promoção"
+   },
+   {
+    "id": "MLB270252",
+    "name": "Segurança Laboral"
+   },
+   {
+    "id": "MLB5454",
+    "name": "Têxtil e Calçado"
+   },
+   {
+    "id": "MLB439268",
+    "name": "Uniformes e Roupa de Trabalho"
+   }
+  ]
+ },
+ {
+  "id": "MLB1648",
+  "name": "Informática",
+  "children": [
+   {
+    "id": "MLB271913",
+    "name": "Acessórios de Antiestática"
+   },
+   {
+    "id": "MLB447778",
+    "name": "Acessórios para PC Gaming"
+   },
+   {
+    "id": "MLB430598",
+    "name": "Armazenamento"
+   },
+   {
+    "id": "MLB430918",
+    "name": "Cabos e Hubs USB"
+   },
+   {
+    "id": "MLB1712",
+    "name": "Componentes para PC"
+   },
+   {
+    "id": "MLB1700",
+    "name": "Conectividade e Redes"
+   },
+   {
+    "id": "MLB278225",
+    "name": "Criptomoedas"
+   },
+   {
+    "id": "MLB1718",
+    "name": "Estabilizadores e No Breaks"
+   },
+   {
+    "id": "MLB421328",
+    "name": "Gift Cards"
+   },
+   {
+    "id": "MLB5875",
+    "name": "Impressão"
+   },
+   {
+    "id": "MLB271908",
+    "name": "Leitores e Scanners"
+   },
+   {
+    "id": "MLB99944",
+    "name": "Limpeza de PCs"
+   },
+   {
+    "id": "MLB14370",
+    "name": "Monitores e Acessórios"
+   },
+   {
+    "id": "MLB430637",
+    "name": "PC de Mesa"
+   },
+   {
+    "id": "MLB1651",
+    "name": "Palms e Handhelds"
+   },
+   {
+    "id": "MLB454379",
+    "name": "Periféricos para PC"
+   },
+   {
+    "id": "MLB430687",
+    "name": "Portáteis e Acessórios"
+   },
+   {
+    "id": "MLB1657",
+    "name": "Projetores e Telas"
+   },
+   {
+    "id": "MLB1723",
+    "name": "Softwares"
+   },
+   {
+    "id": "MLB91757",
+    "name": "Tablets e Acessórios"
+   }
+  ]
+ },
+ {
+  "id": "MLB1182",
+  "name": "Instrumentos Musicais",
+  "children": [
+   {
+    "id": "MLB3004",
+    "name": "Baterias e Percussão"
+   },
+   {
+    "id": "MLB4472",
+    "name": "Caixas de Som"
+   },
+   {
+    "id": "MLB4474",
+    "name": "Equipamento para DJs"
+   },
+   {
+    "id": "MLB434917",
+    "name": "Estúdio de Gravação"
+   },
+   {
+    "id": "MLB278055",
+    "name": "Instrumentos de Corda"
+   },
+   {
+    "id": "MLB278056",
+    "name": "Instrumentos de Sopro"
+   },
+   {
+    "id": "MLB4479",
+    "name": "Metrônomos"
+   },
+   {
+    "id": "MLB434816",
+    "name": "Microfones e Amplificadores"
+   },
+   {
+    "id": "MLB438490",
+    "name": "Partituras e Letras"
+   },
+   {
+    "id": "MLB432934",
+    "name": "Pedais e Acessórios"
+   },
+   {
+    "id": "MLB3022",
+    "name": "Pianos e Teclados"
+   }
+  ]
+ },
+ {
+  "id": "MLB3937",
+  "name": "Joias e Relógios",
+  "children": [
+   {
+    "id": "MLB118024",
+    "name": "Acessórios Para Relógios"
+   },
+   {
+    "id": "MLB404419",
+    "name": "Artigos de Joalharia"
+   },
+   {
+    "id": "MLB431891",
+    "name": "Canetas e Lapiseiras de Luxo"
+   },
+   {
+    "id": "MLB1431",
+    "name": "Joias e Bijuterias"
+   },
+   {
+    "id": "MLB1441",
+    "name": "Pedra Preciosa e Semipreciosa"
+   },
+   {
+    "id": "MLB5122",
+    "name": "Piercings"
+   },
+   {
+    "id": "MLB40282",
+    "name": "Porta Joias"
+   },
+   {
+    "id": "MLB118017",
+    "name": "Relógios"
+   }
+  ]
+ },
+ {
+  "id": "MLB1071",
+  "name": "Pet Shop",
+  "children": [
+   {
+    "id": "MLB270897",
+    "name": "Anfíbios e Répteis"
+   },
+   {
+    "id": "MLB1100",
+    "name": "Aves e Acessórios"
+   },
+   {
+    "id": "MLB458049",
+    "name": "Botas"
+   },
+   {
+    "id": "MLB458041",
+    "name": "Capas de chuva"
+   },
+   {
+    "id": "MLB1117",
+    "name": "Cavalos"
+   },
+   {
+    "id": "MLB458042",
+    "name": "Cintos de segurança"
+   },
+   {
+    "id": "MLB85880",
+    "name": "Coelhos"
+   },
+   {
+    "id": "MLB458036",
+    "name": "Coleiras"
+   },
+   {
+    "id": "MLB458050",
+    "name": "Cortadores de Unhas"
+   },
+   {
+    "id": "MLB458051",
+    "name": "Creme Dental"
+   },
+   {
+    "id": "MLB459698",
+    "name": "Cuidados com os Ouvidos"
+   },
+   {
+    "id": "MLB1072",
+    "name": "Cães"
+   },
+   {
+    "id": "MLB458037",
+    "name": "Escovas e Pentes"
+   },
+   {
+    "id": "MLB458040",
+    "name": "Fraldas"
+   },
+   {
+    "id": "MLB456660",
+    "name": "Gaiolas para Animais"
+   },
+   {
+    "id": "MLB1081",
+    "name": "Gatos"
+   },
+   {
+    "id": "MLB85855",
+    "name": "Guias para Animais"
+   },
+   {
+    "id": "MLB270868",
+    "name": "Insetos"
+   },
+   {
+    "id": "MLB458046",
+    "name": "Laços"
+   },
+   {
+    "id": "MLB459697",
+    "name": "Limpadores Oculares"
+   },
+   {
+    "id": "MLB1091",
+    "name": "Peixes"
+   },
+   {
+    "id": "MLB458038",
+    "name": "Petiscos para Animais"
+   },
+   {
+    "id": "MLB458045",
+    "name": "Recipiente para Ração"
+   },
+   {
+    "id": "MLB458043",
+    "name": "Repelentes Ultrassônicos"
+   },
+   {
+    "id": "MLB1105",
+    "name": "Roedores"
+   },
+   {
+    "id": "MLB458048",
+    "name": "Roupas de Inverno"
+   },
+   {
+    "id": "MLB458033",
+    "name": "Sabonete"
+   }
+  ]
+ },
+ {
+  "id": "MLB264586",
+  "name": "Saúde",
+  "children": [
+   {
+    "id": "MLB264192",
+    "name": "Cuidado da Saúde"
+   },
+   {
+    "id": "MLB277969",
+    "name": "Equipamento Médico"
+   },
+   {
+    "id": "MLB10217",
+    "name": "Massagem"
+   },
+   {
+    "id": "MLB264180",
+    "name": "Mobilidade"
+   },
+   {
+    "id": "MLB264200",
+    "name": "Ortopedia"
+   },
+   {
+    "id": "MLB264201",
+    "name": "Suplementos Alimentares"
+   },
+   {
+    "id": "MLB438401",
+    "name": "Terapias Alternativas"
+   }
+  ]
+ }
+]

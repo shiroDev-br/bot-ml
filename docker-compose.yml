@@ -1,0 +1,67 @@
+# VPS compartilhada (pouca RAM livre): todo serviço tem mem_limit.
+x-app: &app
+  build: .
+  image: bot-mercadolivre-app
+  restart: unless-stopped
+  init: true # xvfb-run trava se for o PID 1
+  env_file: .env
+  environment:
+    DATABASE_URL: postgres://bot:${POSTGRES_PASSWORD}@postgres:5432/bot
+    RABBITMQ_URL: amqp://bot:${RABBITMQ_PASSWORD}@rabbitmq:5672
+  volumes:
+    - ./secrets:/app/secrets # sessões do ML (secrets/ml/<conta>.json) e chips (secrets/wa/<chip>/)
+  depends_on: [postgres, rabbitmq]
+
+services:
+  # Painel (admin + clientes) e login remoto do ML. Publicado via nginx + HTTPS.
+  web:
+    <<: *app
+    mem_limit: 768m # abre um Chromium só durante o login remoto do ML
+    ipc: host
+    ports:
+      - "127.0.0.1:8080:8080"
+
+  # Coletor: abre um Chromium por ciclo (~30 min) e fecha.
+  worker:
+    <<: *app
+    command: ["xvfb-run", "-a", "--server-args=-screen 0 1920x1080x24", "npm", "run", "worker"]
+    mem_limit: 1g
+    ipc: host
+
+  # Envio no WhatsApp: todos os chips de todos os clientes (Baileys, só WebSocket).
+  sender:
+    <<: *app
+    command: ["npm", "run", "sender"]
+    mem_limit: 512m
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      POSTGRES_USER: bot
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: bot
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5433:5432" # acesso local/túnel SSH para depuração
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bot"]
+      interval: 10s
+
+  rabbitmq:
+    image: rabbitmq:4.1-management-alpine
+    restart: unless-stopped
+    mem_limit: 384m
+    environment:
+      RABBITMQ_DEFAULT_USER: bot
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
+    volumes:
+      - rabbitdata:/var/lib/rabbitmq
+    ports:
+      - "127.0.0.1:15672:15672" # painel de gestão (via túnel SSH)
+
+volumes:
+  pgdata:
+  rabbitdata:
